@@ -4,7 +4,7 @@
 
 I build **low-power wearable and body-centric electronics for digital health**. My work uses the human body itself as a communication and sensing medium, to make health monitoring more secure, energy-efficient and trustworthy.
 
-🌐 **Website:** [rajatkumarx.github.io](https://rajatkumarx.github.io/) · 📄 **CV:** [Download](https://rajatkumarx.github.io/cv.pdf)
+🌐 **Website:** [rajatkumarx.github.io](https://rajatkumarx.github.io/) · 📄 **CV:** [Download](https://rajatkumarx.github.io/cv.pdf) · ◆ **Projects:** [Research Projects](https://rajatkumarx.github.io/research-projects/)
 
 ---
 
