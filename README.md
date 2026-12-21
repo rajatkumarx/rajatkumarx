@@ -29,14 +29,11 @@ I build **low-power wearable and body-centric electronics for digital health**. 
 
 ## 📚 Publications
 
-See my full list on [Google Scholar](GOOGLE_SCHOLAR_LINK) and [ORCID](https://orcid.org/0000-0002-8049-4092).
+See my full list on [Google Scholar](https://scholar.google.com/citations?user=5fVw1bMAAAAJ) and [ORCID](https://orcid.org/0000-0002-8049-4092).
 
 ---
 
 ## 📫 Get in Touch
 
 [![Email](https://img.shields.io/badge/Email-rajat.kumar%40kaust.edu.sa-blue?logo=gmail&logoColor=white)](mailto:rajat.kumar@kaust.edu.sa)
-[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Profile-4285F4?logo=googlescholar&logoColor=white)](GOOGLE_SCHOLAR_LINK)
-[![ORCID](https://img.shields.io/badge/ORCID-0000--0002--8049--4092-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0000-0002-8049-4092)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](LINKEDIN_LINK)
-[![ResearchGate](https://img.shields.io/badge/ResearchGate-Profile-00CCBB?logo=researchgate&logoColor=white)](RESEARCHGATE_LINK)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rajat-kumar/)
